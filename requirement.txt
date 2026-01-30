@@ -1,0 +1,27 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+sentence-transformers
+huggingface-hub 
+
+# Environment Variable Management
+python-dotenv
+
+# FAISS
+faiss-cpu
+
+# Streamlit
+streamlit
+
+pypdf
+pymupdf
+
